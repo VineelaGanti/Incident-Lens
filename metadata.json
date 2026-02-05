@@ -1,0 +1,5 @@
+{
+  "name": "Incident Lens — AI Incident Intelligence",
+  "description": "AI that reasons like a senior SRE to explain incidents, rank root causes, and highlight missed interventions.\n\nA smart production incident analyzer that visualizes timelines, root causes, and missed interventions from incident logs.",
+  "requestFramePermissions": []
+}
